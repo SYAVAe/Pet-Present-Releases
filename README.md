@@ -1,23 +1,30 @@
-# Pet Present
+<p align="center">
+  <img src="PetPresent.png" width="96" alt="Pet Present">
+</p>
 
-A little desktop pet that hangs from your cursor. Choose a companion, customize its cord and effects, or draw your own.
+<h1 align="center">Pet Present</h1>
 
-## Downloads
+<p align="center">A little desktop pet that swings from your cursor and lets your clicks pass through.</p>
 
-[Download Pet Present 1.0.0 for Windows (x64)](https://github.com/SYAVAe/Pet-Present-Releases/releases/download/windows-v1.0.0/Pet-Present-Windows.zip)
+Choose a companion or draw your own. Pick a cord, adjust the swing and add a trail of snowflakes or hearts.
 
-[View releases](https://github.com/SYAVAe/Pet-Present-Releases/releases)
+## Get started on Windows
 
-- **Windows x64** — Windows 10 version 1903 or later and Windows 11. Download `Pet-Present-Windows.zip`, extract it, and run `Pet Present.exe`. Instructions are included in English, Ukrainian and Russian.
-- **macOS** — No public build yet.
+1. [Download Pet Present 1.0.1 for Windows x64](https://github.com/SYAVAe/Pet-Present-Releases/releases/download/windows-v1.0.1/Pet-Present-Windows.zip).
+2. Right-click `Pet-Present-Windows.zip` and choose **Extract All**.
+3. Open the extracted folder and double-click **Pet Present.exe**.
+
+Works on Windows 10 version 1903 or later and Windows 11. No installer required. The app and guides are available in English, Ukrainian and Russian.
+
+## Updates
+
+Open **About** to check for Windows updates. Use the Windows or Mac button to see releases for that platform. You choose when to download an update.
+
+[Browse all releases](https://github.com/SYAVAe/Pet-Present-Releases/releases)
+
+Pet Present works offline. Your settings and drawings stay on your computer.
 
 ## Team
 
-| Role | Developer |
-| --- | --- |
-| Creator and lead developer | [SYAVAe](https://github.com/SYAVAe) |
-| Development contributor | [MAXiMusPipe](https://github.com/MAXiMusPipe) |
-
-## Updates and privacy
-
-Pet Present works offline. Opening About on Windows checks GitHub for updates. Settings and drawings stay on your computer. You choose when to download and install an update.
+[SYAVAe](https://github.com/SYAVAe) · Creator and lead developer<br>
+[MAXiMusPipe](https://github.com/MAXiMusPipe) · Development contributor
