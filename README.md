@@ -8,6 +8,10 @@
 
 Choose a companion or draw your own. Pick a cord, adjust the swing and add a trail of snowflakes or hearts.
 
+<p align="center">
+  <img src="Preview.jpg" width="800" alt="Pet Present: a cat and a dachshund hanging from the cursor, and the app window">
+</p>
+
 ## Choose your version
 
 ### [Pet Present for Windows](WINDOWS.md)
