@@ -16,11 +16,11 @@ Choose a companion or draw your own. Pick a cord, adjust the swing and add a tra
 
 ## Choose your version
 
-### [Pet Present for Windows](WINDOWS.md)
+### 💻[Pet Present for Windows](WINDOWS.md)
 
 Windows 10 version 1903 or later and Windows 11.
 
-### [Pet Present for Mac](MAC.md)
+### 🍏[Pet Present for Mac](MAC.md)
 
 Apple chip (macOS 12 or later) or Intel (macOS 14 or later).
 
