@@ -4,6 +4,8 @@ A little desktop pet that hangs from your cursor. Choose a companion, customize 
 
 ## Downloads
 
+[Download Pet Present 1.0.0 for Windows (x64)](https://github.com/SYAVAe/Pet-Present-Releases/releases/download/windows-v1.0.0/Pet-Present-Windows.zip)
+
 [View releases](https://github.com/SYAVAe/Pet-Present-Releases/releases)
 
 - **Windows x64** — Windows 10 version 1903 or later and Windows 11. Download `Pet-Present-Windows.zip`, extract it, and run `Pet Present.exe`. Instructions are included in English, Ukrainian and Russian.
