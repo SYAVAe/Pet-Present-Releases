@@ -4,6 +4,8 @@
 
 <h1 align="center">Pet Present</h1>
 
+<p align="center"><b>English</b> · <a href="README.uk.md">Українська</a> · <a href="README.ru.md">Русский</a></p>
+
 <p align="center">A little desktop pet that swings from your cursor and lets your clicks pass through.</p>
 
 Choose a companion or draw your own. Pick a cord, adjust the swing and add a trail of snowflakes or hearts.

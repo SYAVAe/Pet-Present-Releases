@@ -4,6 +4,8 @@
 
 <h1 align="center">Pet Present for Mac</h1>
 
+<p align="center"><b>English</b> · <a href="MAC.uk.md">Українська</a> · <a href="MAC.ru.md">Русский</a></p>
+
 <p align="center"><a href="README.md">Home</a> · <a href="WINDOWS.md">Windows version</a></p>
 
 ## Get started
